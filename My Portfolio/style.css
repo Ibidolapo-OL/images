@@ -1,0 +1,228 @@
+*
+*{
+     border: 0;
+     padding: 0;
+     margin: 0;
+     box-sizing:border-box;
+}
+
+@media (max-width:768px) {
+     body {
+          background-color: rgba(255, 217, 0, 0.172)
+     }
+}
+
+nav ul {
+display: flex;
+list-style: square;
+gap: 15px;
+}
+
+@media (max-width: 600px) {
+     nav ul{
+          flex-direction: column;
+     }
+}
+
+.logo{
+    border: 1px;
+    padding: 10px;
+    position: center;
+    text-align: center;
+}
+
+.main-header {
+     background: local;
+     padding: 10px;
+     border-bottom: 3px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+.flex-container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(29, 51, 83);
+}
+
+.flex-container
+img{
+    border-radius: 15%;
+    padding: 30px;
+    max-width:450px;
+    height:auto;
+    object-fit: cover;
+    margin: 20px;
+}
+
+.logo-img {
+     border-radius: 50%;
+     max-width: 80px;
+     padding: auto;
+}
+.main-nav {
+     display: flex;
+     justify-content: center;
+     background: rgb(32, 54, 32);
+     align-items: center;
+     padding: 10px;
+}
+
+.nav-links {
+     display: flex;
+     justify-content: center;
+     gap: 20px;  
+     align-items: center;
+}
+
+@media(max-width:600px) {
+     .nav-links {
+          flex-direction: row;
+     }
+}
+
+.about-me {
+     display: flex;
+     max-width: 1200px;
+     margin: 40px auto;
+     gap: 40px;
+     align-items: flex-start;
+     padding: 0 20px;
+}
+
+.profile-photo img {
+     flex-shrink: 0;
+     width: 200px;
+}
+
+.profile-photo {
+     width: 100%;
+     height: auto;
+     border-radius: 5px;
+     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.about-text {
+     flex-grow: 1;
+}
+
+.projects-section {
+     max-width: 1200px;
+     margin: 40px auto;
+     padding: 0 20px;
+}
+
+.projects-section h2 {
+     text-align: center;
+     margin-bottom: 30px;
+     font-size: 2em;
+     border-bottom: 2px solid #007bff;
+     display:inline-block;
+     padding-bottom: 5px;
+}
+.project-card {
+     display:flex;
+     gap: 30px;
+     flex-wrap: wrap;
+     justify-content: center;
+}
+.project-card:hover {
+     transform: (-5px);
+     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+.project-card img {
+     width: 100%;
+     height: auto;
+     border-radius: 4px;
+     margin-bottom: 15px;
+}
+
+.project-card h3 {
+     color: #007bff;
+     margin-bottom: 4px;
+     font-size: 1.5em;
+}
+.project-card p {
+     font-size: 0.95em;
+     columns: #555;
+}
+.card {
+   flex: 1;
+   padding: 20px; background-color: rgb(55, 27, 55);
+   min-width: 200px;
+   color: rgb(221, 217, 217)
+}
+
+.contact-section {
+     max-width: 800px;
+     margin: 40px auto 60px;
+     padding: 20px;
+     background-color: #fff;
+     border-radius: 8px;
+     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-section h2 {
+     color: #007bff;
+}
+
+.contact-section p {
+     margin-bottom: 20px;
+}
+
+.contact-form label {
+     display: block;
+     margin-top: 15px;
+     font-weight: 600;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form input[type="tel"]{
+     width: 100%;
+     padding: 10px;
+     margin-top: 5px;
+     border: 1px solid #ccc;
+     border-radius: 4px;
+     font-size: 1em;
+}
+.gender-options input[type="radio"]{
+     margin-right: 5px;
+}
+.gender-options label{
+     display: inline-block;
+     margin-right:20px;
+     font-weight: normal;
+}
+button {
+    background: rgb(121, 121, 187); 
+    transition: background 0.3s ease;
+}
+button:hover {
+     background: rgb(42, 42, 51);
+}
+
+@media (max-width: 768px) {
+
+}
+.about-me {
+     flex-direction: column;
+     align-items: center;
+     text-align: center;
+}
+
+.profile-photo {
+     width: 150px;
+     margin-bottom: 20px;
+}
+
+.project-card {
+     width: 100%;
+     margin-bottom: 20px;
+}
+
+.project-list {
+     gap: 0;
+}
